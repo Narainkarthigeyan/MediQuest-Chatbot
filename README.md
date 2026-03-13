@@ -16,38 +16,6 @@ The entire system runs locally, ensuring data privacy, zero API cost, and offlin
 7. Displays source snippets used for answering
 8. Privacy-preserving — documents never leave the machine
 
-🏗 System Architecture
-User Question
-      │
-      ▼
-Document Upload (PDF)
-      │
-      ▼
-Text Extraction (PyPDF)
-      │
-      ▼
-Text Chunking
-      │
-      ▼
-Embedding Generation
-(SentenceTransformers)
-      │
-      ▼
-Vector Storage
-(FAISS Index)
-      │
-      ▼
-Similarity Search
-Top-K Relevant Chunks
-      │
-      ▼
-Prompt Construction
-      │
-      ▼
-Local LLM (Ollama - Phi3 Mini)
-      │
-      ▼
-Generated Response
 
 🧠 How It Works
 1. Document Upload
@@ -84,23 +52,7 @@ UI	Streamlit
 PDF Parsing	PyPDF
 Deployment	Local environment
 
-📂 Project Structure
-MediQuest/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-│
-├── data/
-│   └── sample_documents
-│
-├── modules/
-│   ├── document_loader.py
-│   ├── vector_store.py
-│   └── rag_pipeline.py
-│
-└── assets/
-    └── screenshots
+
     
 ⚙ Installation Guide
 1️⃣ Clone the Repository
